@@ -28,11 +28,11 @@ class ViewController: UIViewController {
     
     
     func converseDisplay() {
-        Timer.scheduledTimer(timeInterval: 2, target: self, selector: (#selector(MainController.updateTimer)), userInfo: nil, repeats: false)
+        Timer.scheduledTimer(timeInterval: 2, target: self, selector: (#selector(self.updateTimer)), userInfo: nil, repeats: false)
     }
     
     func updateTimer() {
-        let SportsClubHomeController = TabContestInfoController()
+        let SportsClubHomeController = TabContestController()
         
         SportsClubHomeController.modalTransitionStyle = UIModalTransitionStyle.coverVertical
         
